@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Tracker
+GenericName=File Manager
+Comment=Spatial file manager inspired by classic Mac Finder
+Exec=/projects/tracker-qt/build/src/tracker-qt %U
+Icon=tracker-qt
+Terminal=false
+Type=Application
+Categories=System;FileManager;Qt;KDE;
+MimeType=inode/directory;
+Keywords=files;folders;browser;spatial;finder;

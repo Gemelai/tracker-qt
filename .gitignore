@@ -1,0 +1,10 @@
+build/
+*.o
+*.so
+moc_*
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+.cmake/
+tracker-qt_autogen/
